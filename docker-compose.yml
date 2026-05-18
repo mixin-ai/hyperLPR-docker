@@ -1,0 +1,7 @@
+services:
+  hyperlpr:
+    build: .
+    container_name: hyperlpr3
+    ports:
+      - "8715:8715"
+    restart: unless-stopped
